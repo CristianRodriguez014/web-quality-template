@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "lint": "eslint .",
+    "lint:html": "html-validate index.html",
+    "test": "playwright test"
   },
   "repository": {
     "type": "git",
@@ -13,15 +15,17 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/CristianRodriguez014/web-quality-template/issues"
   },
   "homepage": "https://github.com/CristianRodriguez014/web-quality-template#readme",
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@lhci/cli": "^0.18.0",
     "@playwright/test": "^1.66.1",
     "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "html-validate": "^11.30.0"
   }
 }
