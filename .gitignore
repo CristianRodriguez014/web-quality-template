@@ -15,3 +15,11 @@ Thumbs.db
 
 # IDE
 .vscode/
+
+# Lighthouse reports
+.lighthouseci/
+lighthouse-reports/
+
+# Playwright reports
+test-results/
+playwright-report/

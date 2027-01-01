@@ -4,9 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "lint": "eslint .",
-    "lint:html": "html-validate index.html",
-    "test": "playwright test"
+  "lint": "eslint .",
+  "lint:html": "html-validate index.html",
+  "test": "playwright test",
+  "lighthouse": "lhci autorun"
   },
   "repository": {
     "type": "git",
